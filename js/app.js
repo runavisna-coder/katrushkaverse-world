@@ -4,14 +4,29 @@ const places = {
     emoji: "🏡",
     title: "Катрушкин дом",
     category: "PERSONAL PROFILE",
-    description: "Добро пожаловать в личное пространство главной героини этой вселенной.",
+    description: "Личное пространство главной героини этой вселенной.",
     content: `
+      <div style="text-align:center;margin:15px 0 22px">
+        <div style="display:inline-block;background:white;padding:9px 9px 24px;transform:rotate(-2deg);box-shadow:0 5px 18px #68404a25;max-width:290px;width:90%">
+          <img src="assets/katya-main.jpg" alt="Катя" style="width:100%;height:330px;object-fit:cover;display:block">
+          <div style="font-family:cursive;color:#76505a;margin-top:10px">the birthday girl ♡</div>
+        </div>
+      </div>
       <h3>Личное дело №25</h3>
       <p><b>Имя:</b> Катя</p>
       <p><b>Псевдонимы:</b> Катрушка, Ватрушка</p>
       <p><b>Возраст:</b> 25 лет</p>
       <p><b>Дата рождения:</b> 7 декабря</p>
-      <p>Русые волосы, доброе сердце, громкий смех и подозрительно большое количество талантов.</p>
+      <div style="background:#fff5f1;padding:13px;border-radius:12px;margin:15px 0">
+        <b>Характеристика персонажа</b>
+        <p>Русые волосы, доброе сердце, громкий смех и подозрительно большое количество талантов.</p>
+      </div>
+      <div style="text-align:center;margin:20px 0">
+        <div style="display:inline-block;background:white;padding:8px 8px 22px;transform:rotate(3deg);box-shadow:0 5px 15px #68404a20;max-width:210px;width:75%">
+          <img src="assets/katya-second.jpg" alt="Катя, портрет" style="width:100%;height:230px;object-fit:cover;display:block">
+          <div style="font-family:cursive;color:#76505a;margin-top:9px">a little more katya</div>
+        </div>
+      </div>
       <div class="tag-list">
         <span class="tag">главная героиня</span>
         <span class="tag">25 уровень</span>
@@ -23,7 +38,7 @@ const places = {
     emoji: "🏆",
     title: "Музей достижений",
     category: "HALL OF FAME",
-    description: "Здесь собраны навыки, которые обычный человек обычно не помещает в одно резюме.",
+    description: "Навыки, которые обычный человек обычно не помещает в одно резюме.",
     content: `
       <h3>Дерево навыков</h3>
       <ul>
@@ -44,9 +59,9 @@ const places = {
     description: "Место, где из обычного куска глины появляются маленькие произведения искусства.",
     content: `
       <h3>Архив работ</h3>
-      <p>Здесь будет настоящая галерея фигурок Кати.</p>
-      <p>Добавим фотографии изделий, названия, описания и информацию о заказах.</p>
-      <p><i>Пока ждём фотографии настоящих работ. Чужое творчество выдавать за Катрушкино не будем.</i></p>`
+      <p>Здесь будет галерея настоящих фигурок Кати.</p>
+      <p>Добавим фотографии изделий, названия и истории работ.</p>
+      <p><i>Чужое творчество за Катрушкино выдавать не будем.</i></p>`
   },
 
   cinema: {
@@ -76,8 +91,8 @@ const places = {
     description: "Два сотрудника. Ноль дисциплины. Полная власть над домом.",
     content: `
       <h3>Действующие сотрудники</h3>
-      <p><b>Юстик</b> — кот. Подробности характера и преступлений будут добавлены.</p>
-      <p><b>Полкаша</b> — собака. Подробности характера и преступлений будут добавлены.</p>
+      <p><b>Юстик</b> — кот.</p>
+      <p><b>Полкаша</b> — собака.</p>
       <p>Фотографии и личные досье появятся здесь.</p>`
   },
 
@@ -88,20 +103,18 @@ const places = {
     description: "Архив дружбы, которая длится уже около десяти лет.",
     content: `
       <h3>История продолжается</h3>
-      <p>Здесь будет хронология дружбы: фотографии, памятные события, смешные истории и внутренние шутки.</p>
-      <p>Некоторые воспоминания требуют отдельного расследования.</p>`
+      <p>Здесь будет хронология дружбы: фотографии, памятные события, смешные истории и внутренние шутки.</p>`
   },
 
   secret: {
     emoji: "🎀",
     title: "Комната сюрпризов",
     category: "SECRET ROOM",
-    description: "Ты сюда попала не случайно. Или случайно, но это уже неважно.",
+    description: "Ты сюда попала не случайно.",
     content: `
       <h3>Секретный архив</h3>
-      <p>В этой комнате будут спрятаны пасхалки, мини-игры и секретные сообщения.</p>
-      <p>Некоторые вещи открываются только после исследования других локаций.</p>
-      <div class="tag-list"><span class="tag">секретность: высокая</span></div>`
+      <p>Здесь будут пасхалки, мини-игры и секретные сообщения.</p>
+      <p>Некоторые вещи открываются только после исследования других локаций.</p>`
   },
 
   post: {
@@ -119,11 +132,10 @@ const places = {
     emoji: "💅",
     title: "Лаборатория ногтей",
     category: "NAIL LAB",
-    description: "Территория красивых идей, точных движений и очень серьёзного отношения к маникюру.",
+    description: "Территория красивых идей и точных движений.",
     content: `
       <h3>Каталог дизайнов</h3>
-      <p>Здесь появятся фотографии маникюра Кати, названия дизайнов и коллекции вдохновения.</p>
-      <p>Ждём настоящие фотографии.</p>`
+      <p>Здесь появятся фотографии маникюра Кати, названия дизайнов и коллекции вдохновения.</p>`
   },
 
   kitchen: {
@@ -133,15 +145,14 @@ const places = {
     description: "Вход разрешён. Выход — только после дегустации.",
     content: `
       <h3>Кулинарный архив</h3>
-      <p>Здесь будут фотографии блюд, рецепты и фирменные эксперименты.</p>
-      <p>Раздел находится в процессе наполнения.</p>`
+      <p>Здесь будут фотографии блюд, рецепты и фирменные эксперименты.</p>`
   },
 
   ideas: {
     emoji: "📒",
     title: "Блокнот идей",
     category: "IDEA CORNER",
-    description: "Место для внезапных мыслей, планов и идей, которые нельзя потерять.",
+    description: "Место для внезапных мыслей, планов и идей.",
     content: `
       <h3>Новая заметка</h3>
       <textarea id="idea-input" placeholder="Запиши свою идею..." rows="3" style="width:100%;padding:10px;border:1px solid #e7c9c1;border-radius:10px;background:#fff8ef;color:#4e3039;font:inherit"></textarea>
@@ -167,8 +178,7 @@ const places = {
         <li>🛠 В процессе</li>
         <li>✨ Готово</li>
         <li>💀 Это было ошибкой, но опыт получен</li>
-      </ul>
-      <p>Здесь будет трекер личных проектов.</p>`
+      </ul>`
   }
 };
 
@@ -251,10 +261,11 @@ function setupIdeas() {
 
   function renderIdeas() {
     const ideas = JSON.parse(localStorage.getItem("katrushkaIdeas") || "[]");
+
     list.innerHTML = ideas.map((idea, index) => `
       <div style="background:#fff8ef;padding:10px;margin:8px 0;border-radius:10px;border:1px solid #edcbd0">
         <span>${escapeHTML(idea)}</span>
-        <button data-delete="${index}" style="float:right;border:0;background:none;color:#a44d6b;cursor:pointer">✕</button>
+        <button data-delete="${index}" style="float:right;border:0;background:none;color:#a44d6b">✕</button>
       </div>
     `).join("");
 
@@ -270,6 +281,7 @@ function setupIdeas() {
 
   saveButton.addEventListener("click", () => {
     const value = input.value.trim();
+
     if (!value) {
       showToast("Сначала напиши идею ♡");
       return;
@@ -300,6 +312,7 @@ let pieClicks = 0;
 
 function secretPie() {
   pieClicks++;
+
   if (pieClicks >= 5) {
     showToast("ты нашла секретную ватрушку! 🥧");
     pieClicks = 0;
@@ -310,4 +323,3 @@ document.getElementById("surprise-button").addEventListener("click", secretPie);
 document.getElementById("footer-pie").addEventListener("click", secretPie);
 
 updateCounter();
-                              

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7e9dc">
+  <title>KATRUSHKAVERSE — the little world of Katya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" id="home-link" aria-label="На главную">
+      <span class="brand-mark">✿</span>
+      <span>KATRUSHKA<span class="brand-light">VERSE</span></span>
+    </a>
+    <div class="topbar-right">
+      <span class="edition">SPECIAL EDITION №25</span>
+      <button class="sound-toggle" id="surprise-button" title="Секретная ватрушка" aria-label="Секретная ватрушка">🥧</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home-screen">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A VERY KATRUSHKA PLACE</p>
+        <h1>the world is<br><em>hers.</em> obviously.</h1>
+        <p class="hero-description">маленькая вселенная большой Катрушки.<br>исследовать разрешается, трогать экспонаты — тоже.</p>
+        <div class="hero-meta">
+          <span>EST. 2001</span><i></i><span>LEVEL 25 UNLOCKED</span><i></i><span>MADE WITH LOVE</span>
+        </div>
+      </div>
+      <aside class="hero-sticker">
+        <span class="sticker-star">✳</span>
+        <span class="sticker-small">официально</span>
+        <strong>главная<br>героиня</strong>
+        <span class="sticker-small">этой истории ♡</span>
+      </aside>
+    </section>
+
+    <section class="map-section" aria-labelledby="map-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR VERY OWN LITTLE UNIVERSE</p>
+          <h2 id="map-title">карта владений</h2>
+        </div>
+        <div class="explore-counter"><span id="visited-count">0</span><small>/ 12<br>мест изучено</small></div>
+      </div>
+      <div class="map-instructions"><span>✦</span> нажимай на здания, чтобы заглянуть внутрь</div>
+
+      <div class="map-frame">
+        <div class="map-toolbar">
+          <span class="map-label"><span class="map-live"></span> KATRUSHKA ISLAND</span>
+          <span class="map-coordinates">25° K · 07° XII</span>
+        </div>
+        <div class="town-map" id="town-map" aria-label="Иллюстрированная карта городка Катрушки">
+          <svg class="map-paths" viewBox="0 0 1000 680" preserveAspectRatio="none" aria-hidden="true">
+            <path class="road-shadow" d="M75 340 C170 300 180 190 320 205 S470 330 550 270 S710 130 900 190 M80 520 C190 470 250 540 370 460 S540 410 640 480 S800 540 930 440 M320 205 C300 310 380 370 370 460 M550 270 C520 350 570 420 640 480 M710 130 C760 250 730 350 800 540"/>
+            <path class="road" d="M75 340 C170 300 180 190 320 205 S470 330 550 270 S710 130 900 190 M80 520 C190 470 250 540 370 460 S540 410 640 480 S800 540 930 440 M320 205 C300 310 380 370 370 460 M550 270 C520 350 570 420 640 480 M710 130 C760 250 730 350 800 540"/>
+            <path class="path-dash" d="M75 340 C170 300 180 190 320 205 S470 330 550 270 S710 130 900 190 M80 520 C190 470 250 540 370 460 S540 410 640 480 S800 540 930 440 M320 205 C300 310 380 370 370 460 M550 270 C520 350 570 420 640 480 S800 540 930 440"/>
+          </svg>
+          <div class="map-water water-one"></div><div class="map-water water-two"></div>
+          <div class="map-park park-one"><span>✿</span><span>♣</span><span>✿</span></div>
+          <div class="map-park park-two"><span>♣</span><span>✿</span><span>♣</span></div>
+          <div class="map-label-note note-one">маленький<br>райский уголок</div>
+          <div class="map-label-note note-two">осторожно:<br>тут живёт талант</div>
+          <button class="location location-home" data-location="home"><span class="building">🏡</span><span class="location-name">катрушкин дом</span><span class="location-sub">personal profile</span></button>
+          <button class="location location-achievements" data-location="achievements"><span class="building">🏆</span><span class="location-name">музей достижений</span><span class="location-sub">hall of fame</span></button>
+          <button class="location location-clay" data-location="clay"><span class="building">🏺</span><span class="location-name">глиняная мастерская</span><span class="location-sub">clay studio</span></button>
+          <button class="location location-cinema" data-location="cinema"><span class="building">🎬</span><span class="location-name">мультивселенная</span><span class="location-sub">cinema</span></button>
+          <button class="location location-pets" data-location="pets"><span class="building">🐾</span><span class="location-name">звериное ведомство</span><span class="location-sub">pet department</span></button>
+          <button class="location location-memories" data-location="memories"><span class="building">📸</span><span class="location-name">улица воспоминаний</span><span class="location-sub">friendship archive</span></button>
+          <button class="location location-secret" data-location="secret"><span class="building">🎀</span><span class="location-name">комната сюрпризов</span><span class="location-sub">secret room</span></button>
+          <button class="location location-post" data-location="post"><span class="building">💌</span><span class="location-name">почтовое отделение</span><span class="location-sub">post office</span></button>
+          <button class="location location-nails" data-location="nails"><span class="building">💅</span><span class="location-name">лаборатория ногтей</span><span class="location-sub">nail lab</span></button>
+          <button class="location location-kitchen" data-location="kitchen"><span class="building">🍰</span><span class="location-name">кухня ватрушки</span><span class="location-sub">kitchen</span></button>
+          <button class="location location-ideas" data-location="ideas"><span class="building">📒</span><span class="location-name">блокнот идей</span><span class="location-sub">idea corner</span></button>
+          <button class="location location-factory" data-location="factory"><span class="building">🧵</span><span class="location-name">фабрика идей</span><span class="location-sub">idea factory</span></button>
+          <div class="map-deco deco-flower">✿</div><div class="map-deco deco-heart">♡</div><div class="map-deco deco-spark">✦</div>
+          <div class="map-compass">N<br><span>✧</span></div>
+        </div>
+        <div class="map-footer"><span>✿ handmade map, very official</span><span>NO WRONG TURNS, ONLY SIDE QUESTS</span></div>
+      </div>
+      <div class="map-bottomline"><span>✦</span> 12 мест. бесконечное количество историй. <span>✦</span></div>
+    </section>
+
+    <section class="keepsake-strip">
+      <div class="keepsake-icon">♡</div>
+      <div><p class="eyebrow">A LITTLE REMINDER</p><p>это место сделано специально для тебя. <strong>можно возвращаться сюда сколько угодно.</strong></p></div>
+      <span class="keepsake-doodle">✳</span>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© KATRUSHKAVERSE · 2026</span>
+    <span>built for one very special human</span>
+    <button id="footer-pie" class="footer-pie" aria-label="Нажми несколько раз">🥧</button>
+  </footer>
+
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="location-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Закрыть">×</button>
+      <div class="modal-topline"><span class="modal-category" id="modal-category">LOCATION FILE</span><span class="modal-number" id="modal-number">01 / 12</span></div>
+      <div class="modal-emoji" id="modal-emoji">🏡</div>
+      <p class="eyebrow" id="modal-eyebrow">PERSONAL PROFILE</p>
+      <h2 id="modal-title">Катрушкин дом</h2>
+      <p class="modal-description" id="modal-description"></p>
+      <div class="modal-content" id="modal-content"></div>
+      <div class="modal-bottom"><span>✿ KATRUSHKAVERSE</span><span>EXPLORE AT YOUR OWN RISK</span></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
